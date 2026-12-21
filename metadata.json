@@ -1,0 +1,6 @@
+{
+  "name": "RepoPilot",
+  "description": "Local-first open-source developer intelligence platform to understand unfamiliar Git repositories, explore software architecture, ask questions about codebases, and find contribution opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

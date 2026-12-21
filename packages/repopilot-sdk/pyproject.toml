@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repopilot-sdk"
+version = "0.1.0"
+description = "Python SDK for RepoPilot repository intelligence"
+requires-python = ">=3.10"
+dependencies = [
+  "repopilot-core>=0.1.0",
+  "pydantic>=2.0",
+  "httpx>=0.27",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["repopilot_sdk*"]

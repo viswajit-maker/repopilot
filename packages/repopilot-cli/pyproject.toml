@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repopilot-cli"
+version = "0.1.0"
+description = "Typer CLI for RepoPilot repository intelligence"
+requires-python = ">=3.10"
+dependencies = [
+  "repopilot-core>=0.1.0",
+  "repopilot-sdk>=0.1.0",
+  "typer>=0.12",
+  "rich>=13.0",
+]
+
+[project.scripts]
+repopilot = "repopilot_cli.main:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["repopilot_cli*"]
